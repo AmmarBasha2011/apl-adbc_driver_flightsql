@@ -1,0 +1,20 @@
+{
+  "name": "adbc_driver_flightsql",
+  "package": "adbc-driver-flightsql",
+  "version": "1.0.0",
+  "title": "مكتبة adbc_driver_flightsql — مكتبة adbc_driver_flightsql للغة APL للغة APL",
+  "description": "مكتبة adbc_driver_flightsql للغة APL. كلمات عربية للغة APL تلف حزمة adbc_driver_flightsql.",
+  "entry": "adbc_driver_flightsql_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "adbc-driver-flightsql"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "adbc_driver_flightsql"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-adbc_driver_flightsql"
+}
